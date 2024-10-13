@@ -9,9 +9,9 @@ For editing shop data directly as JSON, you'll have to write everything out manu
      "content": string,   # Form description.
      "categories": [...]   # List of categories.
 ```
-> ### Placeholders:
+> ### Placeholders
 > **{balance}** - Economy balance.
-> ### Example:
+> ### Example
 > ```
 > {
 >     "title": "Shop",
@@ -27,9 +27,9 @@ For editing shop data directly as JSON, you'll have to write everything out manu
      "items": [...]   # List of items.
      "subcategories"?: [...]   # Optional list of subcategories.
 ```
-> ### Placeholders:
+> ### Placeholders
 > 
-> ### Example:
+> ### Example
 > ```
 > {
 >     "title": "Blocks",
@@ -56,9 +56,9 @@ For editing shop data directly as JSON, you'll have to write everything out manu
     "category": string,   # Category identifier.
     "icon": string   # Path to icon image for item.
 ```
-> ### Placeholders:
+> ### Placeholders
 > 
-> ### Example:
+> ### Example
 > ```
 > {
 >     "item": "minecraft:oak_log",
