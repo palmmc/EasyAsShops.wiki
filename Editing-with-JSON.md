@@ -10,7 +10,8 @@ For editing shop data directly as JSON, you'll have to write everything out manu
      "categories": [...]   # List of categories.
 ```
 > ### Placeholders
-> **{balance}** - EconomyPilot balance.   |   **{score:ID}** - Player scoreboard score.
+> **{balance}** - EconomyPilot balance.
+**{score:ID}** - Player scoreboard score.
 > ### Example
 > ```
 > {
