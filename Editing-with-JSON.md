@@ -14,7 +14,7 @@ For editing shop data directly as JSON, you'll have to write everything out manu
 > 
 > **{score:ID}** - Player scoreboard score.
 > ### Example
-> ```
+> ```json
 > {
 >     "title": "Shop",
 >     "content": "Balance: ${balance}",
@@ -32,7 +32,7 @@ For editing shop data directly as JSON, you'll have to write everything out manu
 > ### Placeholders
 > 
 > ### Example
-> ```
+> ```json
 > {
 >     "title": "Blocks",
 >     "icon": "textures/blocks/grass_side_carried.png",
@@ -62,7 +62,7 @@ For editing shop data directly as JSON, you'll have to write everything out manu
 > ### Placeholders
 > 
 > ### Example
-> ```
+> ```json
 > {
 >     "item": "minecraft:oak_log",
 >     "title": "Oak Log",
