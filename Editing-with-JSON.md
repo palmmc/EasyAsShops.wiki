@@ -41,7 +41,8 @@ For editing shop data directly as JSON, you'll have to write everything out manu
 >             "price": 0,
 >             "value": 5,
 >             "category": "blocks",
->             "icon": "textures/blocks/stone.png"
+>             "icon": "textures/blocks/stone.png",
+>             "currency": "default"
 >         }
 >     ]
 > }
