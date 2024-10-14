@@ -11,6 +11,7 @@ For editing shop data directly as JSON, you'll have to write everything out manu
 ```
 > ### Placeholders
 > **{balance}** - EconomyPilot balance.
+
 > **{score:ID}** - Player scoreboard score.
 > ### Example
 > ```
